@@ -1,5 +1,5 @@
 ﻿// Task173RightDesign.cpp : Реализуйте класс vector.
-//
+// Solved
 
 #include <iostream>
 #include <string>

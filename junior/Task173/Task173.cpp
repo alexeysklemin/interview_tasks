@@ -1,5 +1,5 @@
 ﻿// Task173.cpp : 173. Реализуйте класс vector.
-//
+// Solved
 
 #include <iostream>
 #include <string>
@@ -80,7 +80,7 @@
 //
 //};
 
-template <typename T> class anyVector //Именно такой порядок нсли мы делаем template
+template <typename T> class anyVector //Именно такой порядок eсли мы делаем template
                                       //template - обозначает что это шаблон
                                       //<typename T> - любой (шаблонный) тип
 {
